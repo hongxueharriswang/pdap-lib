@@ -134,16 +134,6 @@ pip install -r requirements.txt
 pip install -e .
 ```
 
-### Bootstrap from scratch (no existing source)
-
-If you don't have the repo yet, use the self-contained `bootstrap_pdap.py` script; it embeds
-the entire library and sets up the project tree, virtual environment, VS Code configuration,
-and tests in one command.
-
-```bash
-python3 bootstrap_pdap.py --target ~/projects/pdap
-```
-
 ## Quick start
 
 ```python
